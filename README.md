@@ -54,8 +54,7 @@ offers to run models in the very efficient `exl3`
 quantization. Take a look at the speeds and the
 efficient memory usage!
 
-* [41-tabbyapi-gemma-4-12B-it-exl3.ipynb: gemma-4-12B in exl3 4-bit quantization](41-tabbyapi-gemma-4-12B-it-exl3.ipynb)
-* [42-qwen3.8-27B-exl3.ipynb: a much larger qwen3.8-27B in exl3 4-bit quantization](42-qwen3.8-27B-exl3.ipynb)
+* [41-tabbyapi-qwen3.8-27b-exl3.ipynb: a much larger qwen3.8-27B in exl3 4-bitquantization](41-tabbyapi-qwen3.8-27b-exl3.ipynb)
 
 
 ### llama.cpp
@@ -67,7 +66,10 @@ users.
 
 * [51-llama.cpp-gemma-4-12B-it-q4.ipynb: gemma-4-12b in 4-bit quantization with MTP](51-llama.cpp-gemma-4-12B-it-q4.ipynb)
 * [52-llama.cpp-qwen3.8-27B-q4.ipynb: same for qwen3.8-27B](52-llama.cpp-qwen3.8-27B-q4.ipynb)
-* [53-llama.cpp-qwen3.6-35B-A3B-q4.ipynb: even more speed with MoE qwen3.6-35B-A3B](53-llama.cpp-qwen3.6-35B-A3B-q4.ipynb)
+* [53-llama.cpp-qwen4-35B-A3B-q3.ipynb: even more speed with MoE qwen4-35B-A3B](53-llama.cpp-qwen4-35B-A3B-q3.ipynb)
+* [54-llama.cpp-Inkling-2-Mini.ipynb: try the new Inkling-2-Mini model from Thinking Machines](54-llama.cpp-Inkling-2-Mini.ipynb)
+
+* [61-basalt-qwen4-35B-A3B.ipynb: further optimization for RTX 5090 with basalt](61-basalt-qwen4-35B-A3B.ipynb)
 
 
 ## Running LLMs on the CPU
@@ -75,8 +77,6 @@ users.
 For this, a good starting point is [LM Studio](https://lmstudio.ai/) which is available for all major platforms. However, it is not Open Source Software.
 
 An alternative (but also not completely open) is [ollama](https://ollama.com/).
-
-If you want to run free software, [llama.cpp](https://github.com/ggml-org/llama.cpp) is recommended. It is a very active project with multiple releases per day and supports many current models. `llama.cpp` can also run as server and is compatible to the OpenAI API.
 
 ### Creating your own GGUFs
 
